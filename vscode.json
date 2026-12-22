@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "whichprogram": {
+      "type": "http",
+      "url": "https://www.whichprogram.com/mcp"
+    }
+  }
+}
