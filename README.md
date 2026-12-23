@@ -33,3 +33,9 @@ A browser GET on the endpoint returns HTTP 405. Use the [setup guide](https://ww
 Coverage of a market does not guarantee publisher eligibility. Confirm the current terms with the program before applying. The connector cannot access accounts, apply for programs, create referral links or process payments.
 
 Keep personal information and credentials out of search terms. See [privacy](https://www.whichprogram.com/mcp/help#privacy), [terms](https://www.whichprogram.com/mcp/help#terms) and [support](https://www.whichprogram.com/mcp/help#support).
+
+## License
+
+The [MIT License](LICENSE) applies only to `README.md`, `cursor.json`, `server.json` and `vscode.json` in this repository.
+
+The hosted server implementation and the affiliate program catalog are outside the scope of this license. No trademark rights are granted. The [terms of use](https://www.whichprogram.com/mcp/help#terms) apply to the hosted service.
