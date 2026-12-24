@@ -16,6 +16,26 @@ claude mcp add --transport http whichprogram https://www.whichprogram.com/mcp
 
 A browser GET on the endpoint returns HTTP 405. Use the [setup guide](https://www.whichprogram.com/mcp/help) for browser access.
 
+### Cline
+
+In the Cline CLI, run this once to add the hosted server. If you already have an entry named `whichprogram`, check it in `cline config mcp` first.
+
+```sh
+cline mcp add whichprogram https://www.whichprogram.com/mcp --transport http --yes
+cline config mcp
+```
+
+Look for `whichprogram` with the Streamable HTTP transport. In the Cline extension for VS Code, you can instead add a remote server named `whichprogram` with the URL `https://www.whichprogram.com/mcp`. Choose Streamable HTTP and leave authentication empty.
+
+### Gemini CLI
+
+```sh
+gemini extensions install https://github.com/blogmojo/whichprogram-connectors
+gemini mcp list
+```
+
+The extension provides the hosted MCP connection. Avoid adding the same server separately if you already use this extension.
+
 ## Try it
 
 - Find three software affiliate programs covering Germany with recurring commissions and a cookie window of at least 15 days.
@@ -34,8 +54,14 @@ Coverage of a market does not guarantee publisher eligibility. Confirm the curre
 
 Keep personal information and credentials out of search terms. See [privacy](https://www.whichprogram.com/mcp/help#privacy), [terms](https://www.whichprogram.com/mcp/help#terms) and [support](https://www.whichprogram.com/mcp/help#support).
 
+## Where the data comes from
+
+whichprogram compiles program terms from affiliate network directories, providers’ websites and other program listings. It records commissions, payout conditions and cookie windows for individual offers. A brand may have different terms in each country or network.
+
+The tools read a filtered snapshot of that catalog. They do not sign in to affiliate networks or query them during your search. A missing value means the directory has no figure. Rates and eligibility can change, so check the provider’s current terms before applying. See [sources, processing and freshness](https://www.whichprogram.com/en/methodology).
+
 ## License
 
 The [MIT License](LICENSE) applies only to `README.md`, `cursor.json`, `server.json` and `vscode.json` in this repository.
 
-The hosted server implementation and the affiliate program catalog are outside the scope of this license. No trademark rights are granted. The [terms of use](https://www.whichprogram.com/mcp/help#terms) apply to the hosted service.
+The license excludes all other files, including the Gemini manifest and artwork, as well as the hosted implementation and affiliate program catalog. No trademark rights are granted. The [terms of use](https://www.whichprogram.com/mcp/help#terms) apply to the hosted service.

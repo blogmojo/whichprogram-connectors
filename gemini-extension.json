@@ -1,0 +1,11 @@
+{
+  "name": "whichprogram",
+  "version": "1.0.0",
+  "description": "Find affiliate programs by country or network and compare commissions, cookie windows and payout conditions.",
+  "mcpServers": {
+    "whichprogram": {
+      "httpUrl": "https://www.whichprogram.com/mcp",
+      "timeout": 30000
+    }
+  }
+}
