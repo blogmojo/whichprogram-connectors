@@ -36,6 +36,10 @@ gemini mcp list
 
 The extension provides the hosted MCP connection. Avoid adding the same server separately if you already use this extension.
 
+### Kiro
+
+[Add whichprogram to Kiro](https://kiro.dev/launch/mcp/add?name=whichprogram&config=%7B%22url%22%3A%22https%3A%2F%2Fwww.whichprogram.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D). Review the server URL and confirm the installation in Kiro. The link leaves automatic tool approvals off. See the [privacy policy](https://www.whichprogram.com/mcp/help#privacy) and [support contact](https://www.whichprogram.com/mcp/help#support).
+
 ## Try it
 
 - Find three software affiliate programs covering Germany with recurring commissions and a cookie window of at least 15 days.
