@@ -2,11 +2,14 @@
 
 Search the [whichprogram affiliate directory](https://www.whichprogram.com/en) in English or German. Compare commissions, cookie windows and payout conditions without signing in.
 
-This repository contains client configuration examples and the registry manifest for the hosted service. The server runs on whichprogram.com. There is no local server to install.
+This repository contains client configurations and the registry manifest for the hosted service. The server runs on whichprogram.com. There is no local server to install. The implementation is private. The [MIT license](#license) covers only four files in this repository.
 
 ## Connect
 
-Set the transport to Streamable HTTP, enter `https://www.whichprogram.com/mcp` and choose no authentication. In a client with existing servers, merge the relevant entry into your settings. Use [the Cursor example](cursor.json) or [the VS Code example](vscode.json).
+Set the transport to Streamable HTTP, enter `https://www.whichprogram.com/mcp` and choose no authentication. If you already have other servers configured, keep their entries and add only `whichprogram`.
+
+- For **Cursor**, copy the `whichprogram` entry from [the Cursor example](cursor.json) into the `mcpServers` object in `mcp.json`.
+- For **VS Code**, add `whichprogram` under `servers` in `.vscode/mcp.json`. Use the [VS Code example](vscode.json) with `"type": "http"` for this [editor-managed configuration](https://code.visualstudio.com/docs/agents/reference/mcp-configuration).
 
 For Claude Code, run the following command.
 
